@@ -9,8 +9,8 @@
     "typecheck": "tsc --noEmit"
   },
   "dependencies": {
-    "@upstash/ratelimit": "2.2.0",
-    "@upstash/redis": "1.40.0",
+    "@upstash/ratelimit": "2.2.4",
+    "@upstash/redis": "1.41.1",
     "next": "16.4.3",
     "next-auth": "4.24.15",
     "react": "19.2.9",
